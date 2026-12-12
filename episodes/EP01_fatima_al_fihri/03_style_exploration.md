@@ -1,5 +1,16 @@
 # Episode 1 Visual Style Exploration
 
+> [!IMPORTANT]
+> **Decision (2026-12-12): Variant E is locked as the series style**, generalized as **"Mosaic & Bold Ink"**. The rules, prompt formula, and regional motif table are in [docs/03_visual_style_guide.md](../../docs/03_visual_style_guide.md). The final EP01 illustrations are in `assets/illustrations_mosaic/`. Everything below is kept as the exploration record.
+
+## Final EP01 Set — Mosaic & Bold Ink
+
+| Beat 6 (Fatima) | Beat 7 (Caravan) | Beat 10 (Well) | Beat 11 (Courtyard) |
+| :---: | :---: | :---: | :---: |
+| ![Beat 6](assets/illustrations_mosaic/beat06_fatima_terrace.jpg) | ![Beat 7](assets/illustrations_mosaic/beat07_migration_caravan.jpg) | ![Beat 10](assets/illustrations_mosaic/beat10_courtyard_well.jpg) | ![Beat 11](assets/illustrations_mosaic/beat11_rising_courtyard.jpg) |
+
+---
+
 We tested two aesthetic directions for the series:
 1. **Classic Woodcut Archive** (Obsidian `#121110`, Parchment `#E8DEC8`, Gold `#D4A359`) — saved in `assets/illustrations/` (Beats 6, 7, 10, 11).
 2. **Vibrant Jewel-Tone Editorial** (tailored for a **young 16–30 audience**) — saved in `assets/style_explorations/`.

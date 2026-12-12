@@ -5,7 +5,7 @@
 - **Word Count**: `~298 words` (~149 WPM including deliberate dramatic pauses)
 - **Language**: English
 - **Aspect Ratio**: Designed for **`9:16` Vertical** (Shorts / Reels / TikTok) with safe-zone framing so hero compositions also adapt cleanly to **`16:9` Landscape** (YouTube).
-- **Visual Style**: *"The Living Archive"* — Obsidian `#121110` base, Aged Parchment `#E8DEC8`, Illumination Gold `#D4A359`, Redaction Crimson `#C84B31`. Editorial Serif (*Cormorant Garamond*) + Archival Monospace (*JetBrains Mono*).
+- **Visual Style**: *"Mosaic & Bold Ink"* (locked series style, see [03_visual_style_guide.md](../../docs/03_visual_style_guide.md)). Tokens: Obsidian `#121110`, Parchment `#E8DEC8`, Saffron Gold `#D4A359`, Zellige Cobalt `#194F90`, Zellige Emerald `#16766A`, Redaction Crimson `#C84B31`. Display: Playfair Display; receipts: JetBrains Mono; captions: Inter.
 
 ---
 
@@ -94,22 +94,17 @@ What are *you* building that will still serve people a thousand years from now?
 
 ---
 
-## 4. Locked Visual Asset Prompt Pack (For Consistent Channel Identity)
+## 4. Locked Visual Asset Prompt Pack ("Mosaic & Bold Ink")
 
-Use this **exact style suffix** for every generated/commissioned historical scene so every video looks hand-crafted by the same art director (never generic glossy AI):
+All illustrations use the series style in [03_visual_style_guide.md](../../docs/03_visual_style_guide.md). Each prompt is `[SUBJECT] + [REGIONAL MOTIF] + [LOCKED STYLE SUFFIX]`. Copy the suffix from the style guide exactly.
 
-> **Channel Master Style Suffix**:  
-> `editorial historical ink-and-wash woodcut engraving on warm aged parchment, dramatic chiaroscuro lamp lighting, restrained color palette of obsidian charcoal (#121110), cream parchment (#E8DEC8), and subtle metallic gold leaf highlights (#D4A359), museum archive texture, subtle film grain, cinematic composition, vertical 9:16 framing, no text, no modern artifacts`
+- **Regional motif for this episode (Fez, 9th c.)**: `Moroccan zellige tilework with 8-point star patterns, horseshoe arches, carved cedar and stucco`
 
-### Hero Scene Prompts for This Episode
-1. **Beat 6 (Fatima al-Fihri Silhouette)**:  
-   `Dignified 9th-century North African Muslim woman viewed in three-quarter rear silhouette overlooking the ancient walled city of Fez at golden hour, holding an unrolled architectural scroll, warm sunset rim light` + *[Channel Master Style Suffix]*
-2. **Beat 7 (Kairouan to Fez Merchant Caravan)**:  
-   `9th-century North African merchant caravan crossing Atlas mountain passes toward Fez, lanterns glowing at dusk, ornate brass astrolabe and scrolls packed on horses` + *[Channel Master Style Suffix]*
-3. **Beat 10 (Digging the Well for Builders)**:  
-   `Medieval Moroccan stonemasons and artisans drawing clean water from a newly dug stone courtyard well while constructing grand horseshoe arches in 859 CE Fez, warm morning sunlight beams` + *[Channel Master Style Suffix]*
-4. **Beat 11 (Rising Courtyard Time-Lapse Frame)**:  
-   `Grand 9th-century Moroccan mosque courtyard under construction with carved cedarwood scaffolding and rising geometric horseshoe arches silhouetted against a dramatic amber sky` + *[Channel Master Style Suffix]*
+### Hero Scene Subjects for This Episode
+1. **Beat 6 (Fatima al-Fihri)**: `A dignified 9th-century North African Muslim woman in three-quarter rear view on a carved stone terrace overlooking the walled city and square minarets of Fez at golden hour, in modest Maghrebi robes and head covering, holding a partially unrolled architectural courtyard scroll.` (Done: `assets/style_explorations/variant_E_zellige_stylized.jpg`)
+2. **Beat 7 (Kairouan to Fez caravan)**: `A 9th-century North African merchant family caravan migrating from Kairouan toward Fez through Atlas mountain passes at dusk, robed travelers guiding loaded camels and horses carrying scrolls, textiles and glowing brass lanterns, a distant walled city on the horizon.`
+3. **Beat 10 (Well for the builders)**: `Medieval Moroccan builders in 859 CE Fez drawing fresh water from a newly dug round stone well in a sunlit construction courtyard, horseshoe arches of Al-Qarawiyyin rising behind them with timber scaffolding.`
+4. **Beat 11 (Rising courtyard)**: `The grand courtyard of 9th-century Al-Qarawiyyin under construction at sunset, no people, rows of horseshoe arches, cedarwood scaffolding, the low sun framed through the main arch.`
 
 ---
 
