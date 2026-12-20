@@ -1,0 +1,31 @@
+{
+  "id": "00-example",
+  "title": "One line: what the episode promises",
+  "voice": { "lang": "en" },
+  "lines": [
+    { "id": "s01", "text": "You use this *word* all the time." },
+    { "id": "s02", "text": "It started as a *person's name*.", "pauseAfter": 0.6 }
+  ],
+  "beats": [
+    {
+      "id": "s01-hook",
+      "device": "heroWord",
+      "ground": "ink",
+      "at": "s01",
+      "read": "the word, then a paper strip with the name typed inside",
+      "values": {
+        "word": "algorithm",
+        "name": "al-Khwārizmī",
+        "wipeAt": "s02#3",
+        "printAt": "s02#3+0.34"
+      }
+    }
+  ],
+  "music": {
+    "file": "assets/music/bed.mp3",
+    "volume": 0.165,
+    "fadeIn": 0.4,
+    "fadeOut": 1.5,
+    "drops": [{ "from": "s02#3-0.6", "to": "s02#3+0.3" }]
+  }
+}

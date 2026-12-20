@@ -1,0 +1,66 @@
+/*
+ * forgottenhistory · brand tokens
+ *
+ * Source of truth. scripts/new-episode.mjs copies this file into each video project as
+ * assets/brand.css, so every episode paints from the same three inks.
+ */
+
+:root {
+  /* three inks: paper (the record), ink (the redaction), red (the stamp) */
+  --paper: #ece5d6;
+  --paper-hi: #f9f6ee;
+  --ink: #131315;
+  --red: #cf2b25;
+
+  /* type: a condensed poster face for names and numbers, a typewriter face for records */
+  --display: 'Oswald', sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+
+  /* rhythm */
+  --t-hit: 0.1s;   /* a stamp or a slap lands in this time */
+  --t-wipe: 0.42s; /* a redaction bar crosses its word */
+  --cps: 40;       /* typewriter speed, characters per second */
+}
+
+.fh-ink {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.fh-paper {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.fh-mono {
+  font-family: var(--mono);
+  font-weight: 500;
+}
+
+.fh-disp {
+  font-family: var(--display);
+  font-weight: 700;
+}
+
+/* a typed line: sized to its own text so the reveal can step one character at a time */
+.fh-typed {
+  display: inline-block;
+  white-space: pre;
+  line-height: 1.25;
+}
+
+/* paper fibre: a fixed-seed noise, static, about 8% */
+.fh-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>");
+}
+
+/* a sheet of paper on the ink desk: no soft shadow, one hard printed one */
+.fh-sheet {
+  background: var(--paper-hi);
+  box-shadow: 14px 14px 0 rgba(0, 0, 0, 0.5);
+}

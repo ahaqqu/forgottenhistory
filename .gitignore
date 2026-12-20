@@ -1,0 +1,44 @@
+# Node
+node_modules/
+.npm-cache/
+
+# HyperFrames generated state
+.hyperframes/
+**/.hyperframes/
+renders/
+**/renders/
+beats/
+**/beats/
+.media/
+**/.media/
+**/.thumbnails/
+**/.waveform-cache/
+**/.transcode-cache/
+*.motion.png
+
+# Python environments and caches
+.venv/
+**/.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# Narration is assembled from the per-line clips; regenerate with scripts/tts.mjs
+episodes/*/hyperframes/assets/voice/narration.wav
+episodes/*/hyperframes/assets/voice/lines/*.wav
+
+# The vertical cut's assets are hardlinked copies of the master's; build --aspect 9x16 makes them
+episodes/*/hyperframes-9x16/assets/
+
+# Secrets and local settings
+.env
+.env.*
+*.log
+
+# OS
+.DS_Store
+
+# scratch from earlier sessions: a music audition folder and a HyperFrames home
+cache
+.audio-test/
+.hf-home/
