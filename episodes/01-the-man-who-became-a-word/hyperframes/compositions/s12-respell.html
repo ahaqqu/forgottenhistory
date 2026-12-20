@@ -1,0 +1,147 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .clip { position: absolute; }
+    .a { position: relative; display: inline-block; }
+    .a.fill { position: absolute; inset: 0; display: block; }
+    .page { position: absolute; inset: -70px; overflow: hidden; }
+    .canvas { position: absolute; inset: 70px; }
+
+    .word { font-size: 100px; line-height: 1; white-space: nowrap; font-weight: 600; }
+    .lt { display: inline-block; }
+  </style>
+  <div id="root" class="fh-paper" data-composition-id="s12-respell" data-width="1920" data-height="1080">
+<div class="page fh-paper" data-layout-allow-overflow id="s12-respell-page"><div class="canvas" data-layout-allow-overflow><div class="fh-grain" data-layout-ignore></div>
+      <div id="s12-respell-fn" class="clip" data-layout-allow-overlap data-start="0" data-duration="2.427" style="left:160px;top:822px"><div class="a fh-mono fh-typed" id="s12-respell-fn-a" style="font-family:var(--display);font-weight:700;font-size:40px;line-height:1;text-transform:uppercase">al-Khwārizmī</div></div>
+      <div id="s12-respell-rule" class="clip" data-start="0" data-duration="2.427" style="left:160px;top:798px;width:320px;height:2px"><div class="a fill" id="s12-respell-rule-a" style="height:2px;background:var(--ink)"></div></div>
+      <div id="s12-respell-kick" class="clip" data-start="0.327" data-duration="9.115" style="left:160px;top:110px"><div class="a fh-mono fh-typed" id="s12-respell-kick-a" style="font-size:44px;letter-spacing:.06em;text-transform:uppercase">Latin · 1400s</div></div>
+      <div id="s12-respell-old" class="clip" data-layout-allow-overlap data-start="2.407" data-duration="5.6" style="left:160px;top:250px"><div class="a fh-mono word" id="s12-respell-old-a">algorismus</div></div>
+      <div id="s12-respell-new" class="clip" data-start="8.007" data-duration="1.435" style="left:160px;top:250px"><div class="a fh-mono word" id="s12-respell-new-a"><span class="lt">a</span><span class="lt">l</span><span class="lt">g</span><span class="lt">o</span><span class="lt">r</span><span class="lt">i</span><span class="lt">t</span><span class="lt">h</span><span class="lt">m</span><span class="lt">u</span><span class="lt">s</span></div></div>
+      <div id="s12-respell-tag" class="clip" data-start="3.207" data-duration="6.235" style="left:160px;top:0px"><div class="a fh-mono fh-typed" id="s12-respell-tag-a" style="font-size:44px">the word since the 1100s</div></div>
+      <div id="s12-respell-lineA" class="clip" data-start="4.007" data-duration="5.435" style="left:160px;top:0px"><div class="a fh-mono fh-typed" id="s12-respell-lineA-a" style="font-size:44px;font-weight:600">reshaped to look Greek</div></div>
+      <div id="s12-respell-lineB" class="clip" data-start="5.767" data-duration="3.675" style="left:160px;top:0px"><div class="a fh-mono fh-typed" id="s12-respell-lineB-a" style="font-size:44px">as if from arithmos, &quot;number&quot;</div></div></div></div>
+    <div id="s12-respell-flood" class="clip" data-layout-allow-occlusion data-layout-allow-overflow data-start="9.142" data-duration="0.31" style="left:-70px;top:-70px;width:2060px;height:1220px"><div class="a fill" id="s12-respell-flood-a" style="background:var(--ink)"></div></div>
+  </div>
+  <script>
+  (() => {
+    const ID = "s12-respell";
+    const W = 1920, H = 1080;
+    const DUR = 9.442;
+    const L = {"x":160,"y":110,"w":1600,"h":760};
+    const tl = gsap.timeline({ paused: true });
+    // $('word-a') is this scene's #<scene>-word-a; a leading # in the argument is tolerated
+    const $ = (s) => '#' + ID + '-' + String(s).replace(/^#/, '');
+    const Q = (s) => '#' + ID + '-' + s; // for a selector string GSAP receives whole
+    const M = {"_":"Advance widths in units per 1000 em, read from the font files in templates/short/skeleton/assets/fonts by scripts/font-metrics.py (Oswald instanced at weight 700). Kerning is not included, so a fitted line comes out slightly narrower than its box, never wider.","Oswald":{"0":550,"1":385,"2":514,"3":514,"4":524,"5":509,"6":538,"7":439,"8":521,"9":538,"\r":256," ":256,"!":257,"\"":360,"#":534,"$":485,"%":1006,"&":570,"'":170,"(":338,")":328,"*":423,"+":449,",":238,"-":324,".":244,"/":422,":":278,";":285,"<":398,"=":442,">":398,"?":483,"@":950,"A":551,"B":588,"C":563,"D":586,"E":447,"F":434,"G":582,"H":610,"I":301,"J":349,"K":567,"L":443,"M":704,"N":561,"O":586,"P":571,"Q":586,"R":600,"S":514,"T":445,"U":588,"V":526,"W":697,"X":515,"Y":493,"Z":433,"[":332,"\\":422,"]":324,"^":476,"_":368,"`":307,"a":460,"b":506,"c":468,"d":503,"e":470,"f":320,"g":502,"h":509,"i":265,"j":269,"k":510,"l":274,"m":753,"n":507,"o":483,"p":505,"q":504,"r":383,"s":424,"t":351,"u":504,"v":421,"w":597,"x":442,"y":448,"z":392,"{":374,"|":262,"}":379,"~":481," ":256,"¡":237,"¢":457,"£":490,"¤":555,"¥":475,"¦":217,"§":473,"¨":425,"©":884,"ª":440,"«":488,"¬":499,"®":890,"¯":368,"°":540,"±":449,"²":474,"³":474,"´":307,"µ":491,"¶":521,"·":226,"¸":353,"¹":376,"º":432,"»":494,"¼":852,"½":895,"¾":922,"¿":482,"À":551,"Á":551,"Â":551,"Ã":551,"Ä":551,"Å":551,"Æ":708,"Ç":563,"È":447,"É":447,"Ê":447,"Ë":447,"Ì":301,"Í":301,"Î":301,"Ï":301,"Ð":563,"Ñ":561,"Ò":586,"Ó":586,"Ô":586,"Õ":586,"Ö":586,"×":486,"Ø":572,"Ù":588,"Ú":588,"Û":588,"Ü":588,"Ý":493,"Þ":562,"ß":542,"à":460,"á":460,"â":460,"ã":460,"ä":460,"å":460,"æ":678,"ç":468,"è":470,"é":470,"ê":470,"ë":470,"ì":280,"í":280,"î":280,"ï":280,"ð":520,"ñ":507,"ò":483,"ó":483,"ô":483,"õ":483,"ö":483,"÷":456,"ø":477,"ù":504,"ú":504,"û":504,"ü":504,"ý":448,"þ":494,"ÿ":448,"Ā":551,"ā":460,"Ă":551,"ă":460,"Ą":551,"ą":460,"Ć":563,"ć":468,"Ĉ":563,"ĉ":468,"Ċ":563,"ċ":468,"Č":563,"č":468,"Ď":586,"ď":640,"Đ":589,"đ":500,"Ē":447,"ē":470,"Ĕ":447,"ĕ":470,"Ė":447,"ė":470,"Ę":447,"ę":470,"Ě":447,"ě":470,"Ĝ":582,"ĝ":502,"Ğ":582,"ğ":502,"Ġ":582,"ġ":502,"Ģ":582,"ģ":502,"Ĥ":610,"ĥ":509,"Ħ":540,"ħ":510,"Ĩ":301,"ĩ":280,"Ī":301,"ī":280,"Ĭ":301,"ĭ":280,"Į":301,"į":265,"İ":301,"ı":280,"Ĳ":650,"ĳ":534,"Ĵ":349,"ĵ":277,"Ķ":567,"ķ":510,"ĸ":508,"Ĺ":443,"ĺ":274,"Ļ":443,"ļ":274,"Ľ":443,"ľ":408,"Ŀ":443,"ŀ":363,"Ł":450,"ł":334,"Ń":561,"ń":507,"Ņ":561,"ņ":507,"Ň":561,"ň":507,"ŉ":585,"Ŋ":568,"ŋ":476,"Ō":586,"ō":483,"Ŏ":586,"ŏ":483,"Ő":586,"ő":483,"Œ":718,"œ":705,"Ŕ":600,"ŕ":383,"Ŗ":600,"ŗ":383,"Ř":600,"ř":383,"Ś":514,"ś":424,"Ŝ":514,"ŝ":424,"Ş":514,"ş":424,"Š":514,"š":424,"Ţ":445,"ţ":351,"Ť":445,"ť":436,"Ŧ":445,"ŧ":337,"Ũ":588,"ũ":504,"Ū":588,"ū":504,"Ŭ":588,"ŭ":504,"Ů":588,"ů":504,"Ű":588,"ű":504,"Ų":588,"ų":504,"Ŵ":697,"ŵ":597,"Ŷ":493,"ŷ":448,"Ÿ":493,"Ź":433,"ź":392,"Ż":433,"ż":392,"Ž":433,"ž":392,"ſ":320,"Ə":582,"ƒ":461,"Ơ":586,"ơ":483,"Ư":588,"ư":504,"Ʒ":503,"Ǆ":1011,"ǅ":978,"ǆ":895,"Ǉ":792,"ǈ":712,"ǉ":543,"Ǌ":910,"ǋ":830,"ǌ":776,"Ǎ":551,"ǎ":460,"Ǔ":588,"ǔ":504,"Ǥ":582,"ǥ":501,"Ǧ":582,"ǧ":502,"Ǩ":567,"ǩ":510,"Ǫ":586,"ǫ":483,"Ǯ":503,"ǯ":485,"Ǳ":1011,"ǲ":978,"ǳ":895,"Ǵ":582,"ǵ":502,"Ǻ":551,"ǻ":460,"Ǽ":708,"ǽ":678,"Ǿ":572,"ǿ":477,"Ȁ":551,"ȁ":460,"Ȃ":551,"ȃ":460,"Ȅ":447,"ȅ":470,"Ȇ":447,"ȇ":470,"Ȉ":301,"ȉ":280,"Ȋ":301,"ȋ":280,"Ȍ":586,"ȍ":483,"Ȏ":586,"ȏ":483,"Ȑ":600,"ȑ":383,"Ȓ":600,"ȓ":383,"Ȕ":588,"ȕ":504,"Ȗ":588,"ȗ":504,"Ș":514,"ș":424,"Ț":445,"ț":351,"Ȟ":610,"ȟ":509,"Ȫ":586,"ȫ":483,"Ȭ":586,"ȭ":483,"Ȱ":586,"ȱ":483,"Ȳ":493,"ȳ":448,"ȷ":277,"ə":470,"ʒ":485,"ʻ":203,"ʼ":382,"ˆ":406,"ˇ":402,"ˉ":368,"˚":325,"˜":424,"˝":490,"̀":0,"́":0,"̃":0,"̄":0,"̈":0,"̉":0,"̣":0,"Ḃ":588,"ḃ":506,"Ḋ":586,"ḋ":503,"Ḟ":434,"ḟ":320,"Ṁ":704,"ṁ":753,"Ṗ":571,"ṗ":505,"Ṡ":514,"ṡ":424,"Ṫ":445,"ṫ":351,"Ẁ":697,"ẁ":597,"Ẃ":697,"ẃ":597,"Ẅ":697,"ẅ":597,"ẞ":623,"Ỳ":493,"ỳ":448,"Ỵ":493,"ỵ":448,"Ỷ":493,"ỷ":448,"Ỹ":493,"ỹ":448,"–":558,"—":1051,"‘":204,"’":204,"‚":204,"“":408,"”":402,"„":392,"†":409,"•":478,"…":664,"′":210,"″":378,"‹":288,"›":276,"⁄":172,"₡":563,"₣":434,"₤":490,"₦":561,"₧":1317,"₩":697,"₫":454,"€":560,"₭":647,"₮":445,"₱":629,"₲":582,"₴":514,"₵":563,"₸":445,"₹":579,"₺":586,"₼":588,"₽":570,"ℓ":615,"™":869,"−":473,"∕":422},"IBM Plex Mono":0.6};
+    const K = {
+      cv: null,
+      // a line's width at 100 px, from the face's own advance table (metrics.json): no canvas and
+      // no font loading, so a fit is the same in a preview and in every worker page of a render.
+      // A face without a table is measured on a canvas, which needs its font loaded first
+      width100(text, font) {
+        const family = font.replace(/["']/g, '').trim().split(/\s+/).pop();
+        const table = M[family];
+        if (typeof table === 'number') return table * text.length * 100;
+        if (table) return [...text].reduce((sum, c) => sum + (table[c] ?? table[' ']), 0) / 10;
+        K.cv = K.cv || document.createElement('canvas').getContext('2d');
+        K.cv.font = font;
+        return K.cv.measureText(text).width || 1;
+      },
+      // the largest size at which the line fits maxW
+      fit(text, font, maxW, maxSize) {
+        return Math.max(14, Math.min(maxSize, Math.floor((100 * maxW) / K.width100(text, font))));
+      },
+      type(sel, at, cps) {
+        const el = document.querySelector(sel);
+        if (!el) return 0;
+        const n = Math.max(1, (el.textContent || '').length);
+        const d = n / (cps || 40);
+        tl.fromTo(el, { clipPath: 'inset(-40% 100% -40% -3%)' }, { clipPath: 'inset(-40% -3% -40% -3%)', duration: d, ease: 'steps(' + n + ')' }, at);
+        return d;
+      },
+      // A wipe over something: a strip over a word. 'follow', if given, is called on every frame
+      // with how far the wipe has got (0 to 1), so that what it covers is clipped away as it
+      // passes: text is never merely paper behind paper.
+      wipe(sel, at, from, to, dur, ease, follow) {
+        const el = document.querySelector(sel);
+        tl.fromTo(
+          el,
+          { scaleX: from, transformOrigin: 'left center' },
+          {
+            scaleX: to,
+            duration: dur,
+            ease: ease || 'power3.inOut',
+            onUpdate: follow ? () => follow((gsap.getProperty(el, 'scaleX') - from) / (to - from)) : undefined,
+          },
+          at,
+        );
+      },
+      // hides the left 'fraction' (0 to 1) of an element
+      hideLeft(sel, fraction) {
+        document.querySelector(sel).style.clipPath = 'inset(-20% 0% -20% ' + (fraction * 100).toFixed(2) + '%)';
+      },
+      show(sel, at, dur) {
+        tl.fromTo(document.querySelector(sel), { autoAlpha: 0 }, { autoAlpha: 1, duration: dur || 0.14, ease: 'power2.out' }, at);
+      },
+      place(sel, x, y) {
+        const el = document.querySelector(sel);
+        el.style.left = x + 'px';
+        el.style.top = y + 'px';
+      },
+      // one line's width in px at the size its font string names. Needs no layout, so it is right
+      // even for a clip that is not inside its window yet
+      textW(text, font, spacing) {
+        return ((K.width100(text, font) / 100) * Number(/([\d.]+)px/.exec(font)[1])) + (spacing || 0) * text.length;
+      },
+      // layout boxes in the scene's own coordinates: offsets, so a page landing at 1.06
+      // scale or an element mid-entrance does not skew a measurement.
+      // A clip outside its window has no box while its scene is on screen (that is how the
+      // runtime finds the first scene at load): that is a build error, not a zero. Place such
+      // an element from K.fit and K.textW instead.
+      rect(sel) {
+        const el = document.querySelector(sel);
+        if (!el.offsetParent) throw new Error(sel + ' has no layout to measure; place it from K.textW instead');
+        const root = el.closest('[data-composition-id]');
+        let x = 0, y = 0;
+        for (let n = el; n && n !== root; n = n.offsetParent) { x += n.offsetLeft; y += n.offsetTop; }
+        return { x, y, w: el.offsetWidth, h: el.offsetHeight };
+      },
+    };
+    const faces = ["700 100px Oswald","500 100px \"IBM Plex Mono\"","600 100px \"IBM Plex Mono\"","700 100px \"IBM Plex Mono\""];
+    // Fit needs no font (K.width100), but placing by K.rect does: wait for the faces. load() settles
+    // at once with nothing for a face not declared yet, and the faces are declared in brand.css,
+    // which the page loads first; should that ever fail, wait for the whole set instead
+    const ready = 'fonts' in document
+      ? Promise.all(faces.map((f) => document.fonts.load(f).catch(() => []))).then((lists) => (lists.some((l) => !l.length) ? document.fonts.ready : null))
+      : Promise.resolve();
+    function build() {
+
+    const s = K.fit("algorithmus", '600 100px "IBM Plex Mono"', L.w * 0.94, 320);
+    document.querySelector($('#old-a')).style.fontSize = s + 'px';
+    document.querySelector($('#new-a')).style.fontSize = s + 'px';
+    K.type($('#kick-a'), 0.327);
+    tl.to([$('#fn-a'), $('#rule-a')], { autoAlpha: 0, duration: 0.1, ease: 'none' }, 2.367);
+    tl.fromTo($('#old-a'), { x: 0, y: 572, scale: 40 / s, transformOrigin: '0% 100%', autoAlpha: 0 }, { y: 0, scale: 1, duration: 0.42, ease: 'power3.inOut' }, 2.407);
+    tl.to($('#old-a'), { autoAlpha: 1, duration: 0.1, ease: 'none' }, 2.407);
+    const y1 = 250 + s * 1.1 + 30;
+    K.place($('#tag'), L.x, y1);
+    K.place($('#lineA'), L.x, y1 + 44 * 1.5);
+    K.place($('#lineB'), L.x, y1 + 44 * 3);
+    K.type($('#tag-a'), 3.207);
+    K.type($('#lineA-a'), 4.007);
+    K.type($('#lineB-a'), 5.767);
+    {
+      const TARGET = ["a","l","g","o","r","i","t","h","m","u","s"], GL = 'abcdefghijklmnopqrstuvwxyz';
+      const spans = document.querySelectorAll(Q('new-a .lt'));
+      TARGET.forEach((ch, i) => {
+        const st = { p: 0 };
+        tl.fromTo(st, { p: 0 }, { p: 1, duration: 0.07 * (i + 1), ease: 'none', onUpdate: () => { spans[i].textContent = st.p >= 1 ? ch : GL[Math.floor((st.p * 23 + i * 7) * 6) % 26]; } }, 8.007);
+      });
+    }
+    K.wipe($('#flood-a'), DUR - 0.3, 0, 1, 0.3, 'power3.in');
+      window.__timelines[ID] = tl;
+    }
+    ready.then(build, build);
+  })();
+  </script>
+</template>

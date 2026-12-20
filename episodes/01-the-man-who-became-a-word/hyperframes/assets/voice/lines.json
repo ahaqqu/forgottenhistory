@@ -1,0 +1,144 @@
+{
+  "tempo": 1,
+  "leadIn": 0.35,
+  "tail": 2.6,
+  "duration": 115.97,
+  "lines": [
+    {
+      "id": "s01",
+      "text": "You use this word all the time. It started as a person's name.",
+      "start": 0.35,
+      "end": 4.765,
+      "duration": 4.415,
+      "pauseAfter": 0.7
+    },
+    {
+      "id": "s02",
+      "text": "Baghdad, ninth century. The mathematician Muhammad ibn Musa al-khwah-RIZ-mee writes a book on Indian numerals.",
+      "start": 5.465,
+      "end": 13.782,
+      "duration": 8.317,
+      "pauseAfter": 1.3
+    },
+    {
+      "id": "s03",
+      "text": "In the eleven hundreds, translators put it into Latin under his name: Algorizmi. It opens, 'Dixit Algorizmi.' 'Thus spoke al-khwah-RIZ-mee.'",
+      "start": 15.082,
+      "end": 26.428,
+      "duration": 11.346,
+      "pauseAfter": 0.7
+    },
+    {
+      "id": "s04",
+      "text": "He gave you another word: algebra, from al-jabber, his book's title.",
+      "start": 27.128,
+      "end": 31.968,
+      "duration": 4.84,
+      "pauseAfter": 0.3
+    },
+    {
+      "id": "s05",
+      "text": "Zero comes from sifr, Arabic for 'empty': an idea from India, a word through Arabic.",
+      "start": 32.268,
+      "end": 38.84,
+      "duration": 6.572,
+      "pauseAfter": 0.3
+    },
+    {
+      "id": "s06",
+      "text": "He wasn't alone. From the seven hundreds to the twelve hundreds, science's frontier ran through Baghdad, Cairo, and Cordoba.",
+      "start": 39.14,
+      "end": 48.537,
+      "duration": 9.397,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "s07",
+      "text": "Ibn al-Haytham ran experiments on light. Kepler built on his work six centuries later.",
+      "start": 48.737,
+      "end": 54.802,
+      "duration": 6.065,
+      "pauseAfter": 0.35
+    },
+    {
+      "id": "s08",
+      "text": "Al-Zahrawi designed over two hundred surgical instruments. Europe's surgery manual, for centuries.",
+      "start": 55.152,
+      "end": 62.192,
+      "duration": 7.04,
+      "pauseAfter": 0.35
+    },
+    {
+      "id": "s09",
+      "text": "In twelve forty two, Ibn al-Nafis described blood flowing through the lungs. Nearly four hundred years before Harvey.",
+      "start": 62.542,
+      "end": 70.857,
+      "duration": 8.315,
+      "pauseAfter": 0.35
+    },
+    {
+      "id": "s10",
+      "text": "His manuscript turned up in a Berlin library in nineteen twenty four.",
+      "start": 71.207,
+      "end": 75.473,
+      "duration": 4.266,
+      "pauseAfter": 0.6
+    },
+    {
+      "id": "s11",
+      "text": "So why is he a footnote? Nobody burned his name.",
+      "start": 76.073,
+      "end": 79.603,
+      "duration": 3.53,
+      "pauseAfter": 0.8
+    },
+    {
+      "id": "s12",
+      "text": "In the fourteen hundreds, writers reshaped the word to look Greek, as if it came from arithmos, 'number.' Algorithmus.",
+      "start": 80.403,
+      "end": 89.595,
+      "duration": 9.192,
+      "pauseAfter": 0.25
+    },
+    {
+      "id": "s13",
+      "text": "In the thirteen thirties, Petrarch called the centuries since Rome 'dark.' No room for Baghdad.",
+      "start": 89.845,
+      "end": 96.543,
+      "duration": 6.698,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "s14",
+      "text": "Historians dropped the term. The story didn't.",
+      "start": 96.743,
+      "end": 99.832,
+      "duration": 3.089,
+      "pauseAfter": 0.9
+    },
+    {
+      "id": "s15",
+      "text": "Forgotten by accident. The knowledge made it through. The names didn't.",
+      "start": 100.732,
+      "end": 105.379,
+      "duration": 4.647,
+      "pauseAfter": 0.9
+    },
+    {
+      "id": "s16",
+      "text": "Next time your phone runs an algorithm, remember: that's a person.",
+      "start": 106.279,
+      "end": 110.71,
+      "duration": 4.431,
+      "pauseAfter": 0.25
+    },
+    {
+      "id": "s17",
+      "text": "The full story takes twenty minutes.",
+      "start": 110.96,
+      "end": 113.37,
+      "duration": 2.41,
+      "pauseAfter": 0.35
+    }
+  ]
+}

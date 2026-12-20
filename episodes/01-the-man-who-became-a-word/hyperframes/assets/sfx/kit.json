@@ -1,0 +1,146 @@
+{
+  "slap-a": {
+    "from": "waterboy920-newspaper-9.mp3",
+    "at": [
+      0,
+      0.235
+    ],
+    "fade": [
+      0,
+      0.05
+    ],
+    "align": "peak",
+    "use": "a page landing",
+    "file": "slap-a.wav",
+    "duration": 0.235,
+    "peak": 0
+  },
+  "slap-b": {
+    "from": "kaonaya-rolled-paper-slapping-8.mp3",
+    "at": [
+      0,
+      0.25
+    ],
+    "fade": [
+      0,
+      0.03
+    ],
+    "align": "peak",
+    "use": "a strip or a card landing",
+    "file": "slap-b.wav",
+    "duration": 0.25,
+    "peak": 0.006
+  },
+  "slap-c": {
+    "from": "kaonaya-rolled-paper-slapping-9.mp3",
+    "at": [
+      0,
+      0.38
+    ],
+    "fade": [
+      0,
+      0.05
+    ],
+    "align": "peak",
+    "use": "a lighter landing; the second take of a slap",
+    "file": "slap-c.wav",
+    "duration": 0.38,
+    "peak": 0.01
+  },
+  "tick": {
+    "from": "kaonaya-rolled-paper-slapping-5.mp3",
+    "at": [
+      0,
+      0.12
+    ],
+    "fade": [
+      0,
+      0.02
+    ],
+    "align": "peak",
+    "use": "a small flick: a dot, a slip, a name settling",
+    "file": "tick.wav",
+    "duration": 0.12,
+    "peak": 0
+  },
+  "slide": {
+    "from": "kingofgamers-cz-paper-slide.mp3",
+    "at": [
+      0.52,
+      0.86
+    ],
+    "fade": [
+      0.02,
+      0.06
+    ],
+    "align": "start",
+    "use": "a strip or a bar wiping across",
+    "file": "slide.wav",
+    "duration": 0.34,
+    "peak": 0.212
+  },
+  "slide-long": {
+    "from": "kingofgamers-cz-paper-slide.mp3",
+    "at": [
+      0.52,
+      1.06
+    ],
+    "fade": [
+      0.03,
+      0.12
+    ],
+    "align": "start",
+    "use": "a slow wipe",
+    "file": "slide-long.wav",
+    "duration": 0.54,
+    "peak": 0.212
+  },
+  "flood": {
+    "from": "kinoton-whoosh-1.mp3",
+    "at": [
+      0.13,
+      0.42
+    ],
+    "reverse": true,
+    "fade": [
+      0.03,
+      0.006
+    ],
+    "align": "peak",
+    "use": "the ink flood that ends a paper scene",
+    "file": "flood.wav",
+    "duration": 0.29,
+    "peak": 0.208
+  },
+  "stamp": {
+    "from": "15fpanska-kristyna-haupt-stamp-rubber-plastic.mp3",
+    "at": [
+      3.255,
+      3.45
+    ],
+    "fade": [
+      0,
+      0.04
+    ],
+    "align": "peak",
+    "use": "the verdict stamp",
+    "under": [
+      {
+        "from": "mpuffenbarger-thump.mp3",
+        "at": [
+          0.125,
+          0.35
+        ],
+        "fade": [
+          0,
+          0.14
+        ],
+        "level": -15,
+        "filter": "lowpass=f=250"
+      }
+    ],
+    "file": "stamp.wav",
+    "duration": 0.225,
+    "peak": 0.06
+  }
+}
